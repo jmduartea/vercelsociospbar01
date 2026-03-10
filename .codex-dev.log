@@ -1,0 +1,53 @@
+
+> socios-pbar01@1.0.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 4.2s
+ ○ Compiling / ...
+ ✓ Compiled / in 2.8s (542 modules)
+ GET / 200 in 3654ms
+ ✓ Compiled in 5.6s (556 modules)
+ ✓ Compiled in 1811ms (556 modules)
+ ○ Compiling /api/files/[fileName] ...
+ ✓ Compiled /api/files/[fileName] in 892ms (301 modules)
+ GET /api/files/Socios.xlsx 404 in 2269ms
+ ✓ Compiled in 1383ms (556 modules)
+ GET / 200 in 913ms
+ GET / 200 in 163ms
+ GET / 200 in 86ms
+ ○ Compiling /config ...
+ ✓ Compiled /config in 1016ms (548 modules)
+ ✓ Compiled in 1251ms (548 modules)
+ ○ Compiling /manifest.webmanifest ...
+ ✓ Compiled /manifest.webmanifest in 590ms (308 modules)
+ GET /manifest.webmanifest 200 in 789ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 745ms (586 modules)
+ GET /icon-192.png 404 in 1108ms
+ ✓ Compiled in 1721ms (634 modules)
+ ✓ Compiled /icon in 365ms (349 modules)
+ GET /icon?19dd9d86fe0ea9fc 500 in 1403ms
+ GET /icon?19dd9d86fe0ea9fc 500 in 71ms
+ GET /icon?19dd9d86fe0ea9fc 500 in 42ms
+ GET /icon?19dd9d86fe0ea9fc 500 in 40ms
+ ✓ Compiled in 1046ms (643 modules)
+ GET /icon?19dd9d86fe0ea9fc 500 in 87ms
+ GET /icon?19dd9d86fe0ea9fc 500 in 46ms
+ GET /icon?19dd9d86fe0ea9fc 500 in 39ms
+ GET /manifest.webmanifest 200 in 360ms
+ GET / 200 in 375ms
+ ✓ Compiled in 1815ms (644 modules)
+ GET /icon?dcd592e348e34de4 500 in 113ms
+ GET /icon?dcd592e348e34de4 500 in 55ms
+ GET /icon?dcd592e348e34de4 500 in 40ms
+ GET /icon?dcd592e348e34de4 500 in 220ms
+ ○ Compiling /icon-192.png ...
+ ✓ Compiled /icon-192.png in 678ms (315 modules)
+ GET /icon-192.png 500 in 896ms
+ GET /icon-192.png 500 in 24ms
+ ✓ Compiled /manifest.webmanifest in 442ms (348 modules)
+ GET /manifest.webmanifest 200 in 731ms

@@ -1,0 +1,364 @@
+[Error: EPERM: operation not permitted, open 'C^CUsers\jduarte\Documents\workSpacePrueba\sociosPBAR01\.next\trace'] {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\jduarte\\Documents\\workSpacePrueba\\sociosPBAR01\\.next\\trace'
+}
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⨯ Error: failed to pipe response
+    at pipeToNodeResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\pipe-readable.js:126:15)
+    at async sendResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\send-response.js:44:13)
+    at async doRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1396:25)
+    at async cacheEntry.responseCache.get.routeKind (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1576:40)
+    at async DevServer.renderToResponseWithComponentsImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1496:28)
+    at async DevServer.renderPageComponent (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:818:17)
+    at async C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:359:24) {
+  [cause]: TypeError: Invalid URL
+      at new URL (node:internal/url:806:29)
+      at fileURLToPath (node:internal/url:1485:12)
+      at file:///C:/Users/jduarte/Documents/workSpacePrueba/sociosPBAR01/node_modules/next/dist/compiled/@vercel/og/index.node.js:18988:32
+      at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+      at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+      at async Object.start (webpack-internal:///(app-metadata-route)/./node_modules/next/dist/server/og/image-response.js:21:18) {
+    code: 'ERR_INVALID_URL',
+    input: '.\\file:\\C:\\Users\\jduarte\\Documents\\workSpacePrueba\\sociosPBAR01\\node_modules\\next\\dist\\compiled\\@vercel\\og\\noto-sans-v27-latin-regular.ttf'
+  }
+}
+ ⨯ Error: failed to pipe response
+    at pipeToNodeResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\pipe-readable.js:126:15)
+    at async sendResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\send-response.js:44:13)
+    at async doRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1396:25)
+    at async cacheEntry.responseCache.get.routeKind (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1576:40)
+    at async DevServer.renderToResponseWithComponentsImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1496:28)
+    at async DevServer.renderPageComponent (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:818:17)
+    at async C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:359:24) {
+  [cause]: TypeError: Invalid URL
+      at new URL (node:internal/url:806:29)
+      at fileURLToPath (node:internal/url:1485:12)
+      at file:///C:/Users/jduarte/Documents/workSpacePrueba/sociosPBAR01/node_modules/next/dist/compiled/@vercel/og/index.node.js:18988:32
+      at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+      at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+      at async Object.start (webpack-internal:///(app-metadata-route)/./node_modules/next/dist/server/og/image-response.js:21:18) {
+    code: 'ERR_INVALID_URL',
+    input: '.\\file:\\C:\\Users\\jduarte\\Documents\\workSpacePrueba\\sociosPBAR01\\node_modules\\next\\dist\\compiled\\@vercel\\og\\noto-sans-v27-latin-regular.ttf'
+  }
+}
+ ⨯ Error: failed to pipe response
+    at pipeToNodeResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\pipe-readable.js:126:15)
+    at async sendResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\send-response.js:44:13)
+    at async doRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1396:25)
+    at async cacheEntry.responseCache.get.routeKind (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1576:40)
+    at async DevServer.renderToResponseWithComponentsImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1496:28)
+    at async DevServer.renderPageComponent (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:818:17)
+    at async C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:359:24) {
+  [cause]: TypeError: Invalid URL
+      at new URL (node:internal/url:806:29)
+      at fileURLToPath (node:internal/url:1485:12)
+      at file:///C:/Users/jduarte/Documents/workSpacePrueba/sociosPBAR01/node_modules/next/dist/compiled/@vercel/og/index.node.js:18988:32
+      at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+      at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+      at async Object.start (webpack-internal:///(app-metadata-route)/./node_modules/next/dist/server/og/image-response.js:21:18) {
+    code: 'ERR_INVALID_URL',
+    input: '.\\file:\\C:\\Users\\jduarte\\Documents\\workSpacePrueba\\sociosPBAR01\\node_modules\\next\\dist\\compiled\\@vercel\\og\\noto-sans-v27-latin-regular.ttf'
+  }
+}
+ ⨯ Error: failed to pipe response
+    at pipeToNodeResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\pipe-readable.js:126:15)
+    at async sendResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\send-response.js:44:13)
+    at async doRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1396:25)
+    at async cacheEntry.responseCache.get.routeKind (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1576:40)
+    at async DevServer.renderToResponseWithComponentsImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1496:28)
+    at async DevServer.renderPageComponent (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:818:17)
+    at async C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:359:24) {
+  [cause]: TypeError: Invalid URL
+      at new URL (node:internal/url:806:29)
+      at fileURLToPath (node:internal/url:1485:12)
+      at file:///C:/Users/jduarte/Documents/workSpacePrueba/sociosPBAR01/node_modules/next/dist/compiled/@vercel/og/index.node.js:18988:32
+      at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+      at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+      at async Object.start (webpack-internal:///(app-metadata-route)/./node_modules/next/dist/server/og/image-response.js:21:18) {
+    code: 'ERR_INVALID_URL',
+    input: '.\\file:\\C:\\Users\\jduarte\\Documents\\workSpacePrueba\\sociosPBAR01\\node_modules\\next\\dist\\compiled\\@vercel\\og\\noto-sans-v27-latin-regular.ttf'
+  }
+}
+ ⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+ ⨯ Error: failed to pipe response
+    at pipeToNodeResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\pipe-readable.js:126:15)
+    at async sendResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\send-response.js:44:13)
+    at async doRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1396:25)
+    at async cacheEntry.responseCache.get.routeKind (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1576:40)
+    at async DevServer.renderToResponseWithComponentsImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1496:28)
+    at async DevServer.renderPageComponent (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:818:17)
+    at async C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:359:24) {
+  [cause]: TypeError: Invalid URL
+      at new URL (node:internal/url:806:29)
+      at fileURLToPath (node:internal/url:1485:12)
+      at file:///C:/Users/jduarte/Documents/workSpacePrueba/sociosPBAR01/node_modules/next/dist/compiled/@vercel/og/index.node.js:18988:32
+      at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+      at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+      at async Object.start (webpack-internal:///(app-metadata-route)/./node_modules/next/dist/server/og/image-response.js:21:18) {
+    code: 'ERR_INVALID_URL',
+    input: '.\\file:\\C:\\Users\\jduarte\\Documents\\workSpacePrueba\\sociosPBAR01\\node_modules\\next\\dist\\compiled\\@vercel\\og\\noto-sans-v27-latin-regular.ttf'
+  }
+}
+ ⨯ Error: failed to pipe response
+    at pipeToNodeResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\pipe-readable.js:126:15)
+    at async sendResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\send-response.js:44:13)
+    at async doRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1396:25)
+    at async cacheEntry.responseCache.get.routeKind (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1576:40)
+    at async DevServer.renderToResponseWithComponentsImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1496:28)
+    at async DevServer.renderPageComponent (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:818:17)
+    at async C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:359:24) {
+  [cause]: TypeError: Invalid URL
+      at new URL (node:internal/url:806:29)
+      at fileURLToPath (node:internal/url:1485:12)
+      at file:///C:/Users/jduarte/Documents/workSpacePrueba/sociosPBAR01/node_modules/next/dist/compiled/@vercel/og/index.node.js:18988:32
+      at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+      at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+      at async Object.start (webpack-internal:///(app-metadata-route)/./node_modules/next/dist/server/og/image-response.js:21:18) {
+    code: 'ERR_INVALID_URL',
+    input: '.\\file:\\C:\\Users\\jduarte\\Documents\\workSpacePrueba\\sociosPBAR01\\node_modules\\next\\dist\\compiled\\@vercel\\og\\noto-sans-v27-latin-regular.ttf'
+  }
+}
+ ⨯ Error: failed to pipe response
+    at pipeToNodeResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\pipe-readable.js:126:15)
+    at async sendResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\send-response.js:44:13)
+    at async doRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1396:25)
+    at async cacheEntry.responseCache.get.routeKind (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1576:40)
+    at async DevServer.renderToResponseWithComponentsImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1496:28)
+    at async DevServer.renderPageComponent (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:818:17)
+    at async C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:359:24) {
+  [cause]: TypeError: Invalid URL
+      at new URL (node:internal/url:806:29)
+      at fileURLToPath (node:internal/url:1485:12)
+      at file:///C:/Users/jduarte/Documents/workSpacePrueba/sociosPBAR01/node_modules/next/dist/compiled/@vercel/og/index.node.js:18988:32
+      at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+      at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+      at async Object.start (webpack-internal:///(app-metadata-route)/./node_modules/next/dist/server/og/image-response.js:21:18) {
+    code: 'ERR_INVALID_URL',
+    input: '.\\file:\\C:\\Users\\jduarte\\Documents\\workSpacePrueba\\sociosPBAR01\\node_modules\\next\\dist\\compiled\\@vercel\\og\\noto-sans-v27-latin-regular.ttf'
+  }
+}
+ ⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+ ⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+ ⨯ Error: failed to pipe response
+    at pipeToNodeResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\pipe-readable.js:126:15)
+    at async sendResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\send-response.js:44:13)
+    at async doRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1396:25)
+    at async cacheEntry.responseCache.get.routeKind (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1576:40)
+    at async DevServer.renderToResponseWithComponentsImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1496:28)
+    at async DevServer.renderPageComponent (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:818:17)
+    at async C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:359:24) {
+  [cause]: TypeError: Invalid URL
+      at new URL (node:internal/url:806:29)
+      at fileURLToPath (node:internal/url:1485:12)
+      at file:///C:/Users/jduarte/Documents/workSpacePrueba/sociosPBAR01/node_modules/next/dist/compiled/@vercel/og/index.node.js:18988:32
+      at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+      at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+      at async Object.start (webpack-internal:///(app-metadata-route)/./node_modules/next/dist/server/og/image-response.js:21:18) {
+    code: 'ERR_INVALID_URL',
+    input: '.\\file:\\C:\\Users\\jduarte\\Documents\\workSpacePrueba\\sociosPBAR01\\node_modules\\next\\dist\\compiled\\@vercel\\og\\noto-sans-v27-latin-regular.ttf'
+  }
+}
+ ⨯ Error: failed to pipe response
+    at pipeToNodeResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\pipe-readable.js:126:15)
+    at async sendResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\send-response.js:44:13)
+    at async doRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1396:25)
+    at async cacheEntry.responseCache.get.routeKind (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1576:40)
+    at async DevServer.renderToResponseWithComponentsImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1496:28)
+    at async DevServer.renderPageComponent (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:818:17)
+    at async C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:359:24) {
+  [cause]: TypeError: Invalid URL
+      at new URL (node:internal/url:806:29)
+      at fileURLToPath (node:internal/url:1485:12)
+      at file:///C:/Users/jduarte/Documents/workSpacePrueba/sociosPBAR01/node_modules/next/dist/compiled/@vercel/og/index.node.js:18988:32
+      at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+      at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+      at async Object.start (webpack-internal:///(app-metadata-route)/./node_modules/next/dist/server/og/image-response.js:21:18) {
+    code: 'ERR_INVALID_URL',
+    input: '.\\file:\\C:\\Users\\jduarte\\Documents\\workSpacePrueba\\sociosPBAR01\\node_modules\\next\\dist\\compiled\\@vercel\\og\\noto-sans-v27-latin-regular.ttf'
+  }
+}
+ ⨯ Error: failed to pipe response
+    at pipeToNodeResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\pipe-readable.js:126:15)
+    at async sendResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\send-response.js:44:13)
+    at async doRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1396:25)
+    at async cacheEntry.responseCache.get.routeKind (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1576:40)
+    at async DevServer.renderToResponseWithComponentsImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1496:28)
+    at async DevServer.renderPageComponent (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:818:17)
+    at async C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:359:24) {
+  [cause]: TypeError: Invalid URL
+      at new URL (node:internal/url:806:29)
+      at fileURLToPath (node:internal/url:1485:12)
+      at file:///C:/Users/jduarte/Documents/workSpacePrueba/sociosPBAR01/node_modules/next/dist/compiled/@vercel/og/index.node.js:18988:32
+      at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+      at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+      at async Object.start (webpack-internal:///(app-metadata-route)/./node_modules/next/dist/server/og/image-response.js:21:18) {
+    code: 'ERR_INVALID_URL',
+    input: '.\\file:\\C:\\Users\\jduarte\\Documents\\workSpacePrueba\\sociosPBAR01\\node_modules\\next\\dist\\compiled\\@vercel\\og\\noto-sans-v27-latin-regular.ttf'
+  }
+}
+ ⨯ Error: failed to pipe response
+    at pipeToNodeResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\pipe-readable.js:126:15)
+    at async sendResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\send-response.js:44:13)
+    at async doRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1396:25)
+    at async cacheEntry.responseCache.get.routeKind (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1576:40)
+    at async DevServer.renderToResponseWithComponentsImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1496:28)
+    at async DevServer.renderPageComponent (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:818:17)
+    at async C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:359:24) {
+  [cause]: TypeError: Invalid URL
+      at new URL (node:internal/url:806:29)
+      at fileURLToPath (node:internal/url:1485:12)
+      at file:///C:/Users/jduarte/Documents/workSpacePrueba/sociosPBAR01/node_modules/next/dist/compiled/@vercel/og/index.node.js:18988:32
+      at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+      at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+      at async Object.start (webpack-internal:///(app-metadata-route)/./node_modules/next/dist/server/og/image-response.js:21:18) {
+    code: 'ERR_INVALID_URL',
+    input: '.\\file:\\C:\\Users\\jduarte\\Documents\\workSpacePrueba\\sociosPBAR01\\node_modules\\next\\dist\\compiled\\@vercel\\og\\noto-sans-v27-latin-regular.ttf'
+  }
+}
+ ⨯ Error: failed to pipe response
+    at pipeToNodeResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\pipe-readable.js:126:15)
+    at async sendResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\send-response.js:44:13)
+    at async doRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1396:25)
+    at async cacheEntry.responseCache.get.routeKind (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1588:28)
+    at async DevServer.renderToResponseWithComponentsImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1496:28)
+    at async DevServer.renderPageComponent (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:818:17)
+    at async C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:359:24) {
+  [cause]: TypeError: Invalid URL
+      at new URL (node:internal/url:806:29)
+      at fileURLToPath (node:internal/url:1485:12)
+      at file:///C:/Users/jduarte/Documents/workSpacePrueba/sociosPBAR01/node_modules/next/dist/compiled/@vercel/og/index.node.js:18988:32
+      at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+      at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+      at async Object.start (webpack-internal:///(app-metadata-route)/./node_modules/next/dist/server/og/image-response.js:21:18) {
+    code: 'ERR_INVALID_URL',
+    input: '.\\file:\\C:\\Users\\jduarte\\Documents\\workSpacePrueba\\sociosPBAR01\\node_modules\\next\\dist\\compiled\\@vercel\\og\\noto-sans-v27-latin-regular.ttf'
+  }
+}
+ ⨯ Error: failed to pipe response
+    at pipeToNodeResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\pipe-readable.js:126:15)
+    at async sendResponse (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\send-response.js:44:13)
+    at async doRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1396:25)
+    at async cacheEntry.responseCache.get.routeKind (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1588:28)
+    at async DevServer.renderToResponseWithComponentsImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1496:28)
+    at async DevServer.renderPageComponent (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1924:24)
+    at async DevServer.renderToResponseImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\base-server.js:818:17)
+    at async C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\jduarte\Documents\workSpacePrueba\sociosPBAR01\node_modules\next\dist\server\lib\router-server.js:359:24) {
+  [cause]: TypeError: Invalid URL
+      at new URL (node:internal/url:806:29)
+      at fileURLToPath (node:internal/url:1485:12)
+      at file:///C:/Users/jduarte/Documents/workSpacePrueba/sociosPBAR01/node_modules/next/dist/compiled/@vercel/og/index.node.js:18988:32
+      at ModuleJob.run (node:internal/modules/esm/module_job:325:25)
+      at async ModuleLoader.import (node:internal/modules/esm/loader:606:24)
+      at async Object.start (webpack-internal:///(app-metadata-route)/./node_modules/next/dist/server/og/image-response.js:21:18) {
+    code: 'ERR_INVALID_URL',
+    input: '.\\file:\\C:\\Users\\jduarte\\Documents\\workSpacePrueba\\sociosPBAR01\\node_modules\\next\\dist\\compiled\\@vercel\\og\\noto-sans-v27-latin-regular.ttf'
+  }
+}
